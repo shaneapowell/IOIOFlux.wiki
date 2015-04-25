@@ -9,10 +9,10 @@
 ## [See it in action on YouTube](https://www.youtube.com/watch?v=mvIGIbL5Imk&list=UUCVfIcQtDo82D_afL2mQ-_g) 
 
 ## Build Your Own 
-* [Hardware](hardware_diy)
-* [Software](software_diy)
-* [Contribute/Modify](software_modify)
-* [Troubleshooting](troubleshooting)
+* [Hardware](Hardware-DIY)
+* [Software](Software-DIY)
+* [Contribute/Modify](Contribute---Modify)
+* [Troubleshooting](Troubleshooting)
 
 ![](https://raw.githubusercontent.com/shaneapowell/IOIOFlux/master/wiki/img/flux_and_tablet.jpg)
 
