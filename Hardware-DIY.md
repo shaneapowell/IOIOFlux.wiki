@@ -143,5 +143,4 @@ Now.. just button it all up.  Plug in the wires as you see here, power it up wit
 
 Now, go to the [Google Play Store](https://play.google.com/store/apps/details?id=org.bitbucket.shaneapowell.ioioflux), and install the IOIOFlux application to control you new time manipulation device (aka Flux Capacitor).
 
-[ ![Google Play](https://raw.githubusercontent.com/shaneapowell/IOIOFlux/master/wiki/img/google-play-button.jpg) ](https://play.google.com/store/apps/details?id=org.bitbucket.shaneapowell.ioioflux)
-
+[ ![Google Play](https://raw.githubusercontent.com/shaneapowell/IOIOFlux/master/wiki/img/google-play-button.jpg) ](https://play.google.com/store/apps/details?id=com.github.shaneapowell.ioioflux)
