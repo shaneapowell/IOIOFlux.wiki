@@ -2,7 +2,7 @@
 *This wiki is still a work in progress, so please be patient*
 
 ![IOIOFlux](https://raw.githubusercontent.com/shaneapowell/IOIOFlux/master/wiki/img/web_hi_res_512.png)
-[ ![Google Play](https://raw.githubusercontent.com/shaneapowell/IOIOFlux/master/wiki/img/google-play-button.jpg) ](https://play.google.com/store/apps/details?id=org.bitbucket.shaneapowell.ioioflux)
+[ ![Google Play](https://raw.githubusercontent.com/shaneapowell/IOIOFlux/master/wiki/img/google-play-button.jpg) ](https://play.google.com/store/apps/details?id=com.github.shaneapowell.ioioflux)
 
 ## IOIOFlux is both the Hardware and Software to build and run a Flux Capacitor Powered by an Android Device and a [IOIO Board](https://github.com/ytai/ioio/wiki). ##
 
