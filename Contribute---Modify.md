@@ -7,4 +7,4 @@ I need to do some more cleanup of the code though, so please forgive any ??? WTF
 ## More TBA Soon.##
 
 ## For now, just download the Play Store app, and have fun with it
-[ ![Google Play](https://raw.githubusercontent.com/shaneapowell/IOIOFlux/master/wiki/img/google-play-button.jpg) ](https://play.google.com/store/apps/details?id=org.bitbucket.shaneapowell.ioioflux)
+[ ![Google Play](https://raw.githubusercontent.com/shaneapowell/IOIOFlux/master/wiki/img/google-play-button.jpg) ](https://play.google.com/store/apps/details?id=com.github.shaneapowell.ioioflux)
