@@ -4,7 +4,7 @@ Start by downloading the Play Store app onto your mobile device.  A word of warn
 
 ** If you have access to an Android Phone, I suggest you start with it. **
 
-[ ![Google Play](https://raw.githubusercontent.com/shaneapowell/IOIOFlux/master/wiki/img/google-play-button.jpg) ](https://play.google.com/store/apps/details?id=org.bitbucket.shaneapowell.ioioflux)
+[ ![Google Play](https://raw.githubusercontent.com/shaneapowell/IOIOFlux/master/wiki/img/google-play-button.jpg) ](https://play.google.com/store/apps/details?id=com.github.shaneapowell.ioioflux)
 
 
 ## How to Install, Setup and Configure the IOIOFlux App
